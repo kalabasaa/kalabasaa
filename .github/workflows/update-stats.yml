@@ -2,9 +2,13 @@
 name: Update GitHub Stats
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: '0 3 * * *'
-  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-stats.yml'
 
 permissions:
   contents: write
@@ -16,24 +20,13 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generate Statistics
+      - name: Generate GitHub Statistics
+        id: stats
         uses: cicirello/user-statistician@v1
         with:
-          image-file: images/stats.svg
-          colors: '#000000 #333333 #FFFFFF #FFFFFF #FFFFFF'
+          image-file: images/userstats.svg
+          colors: dark
           show-border: false
           custom-title: GitHub Statistics
-          category-order: general, repositories, contributions
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate Languages
-        uses: cicirello/user-statistician@v1
-        with:
-          image-file: images/languages.svg
-          colors: '#000000 #333333 #FFFFFF #FFFFFF #FFFFFF'
-          show-border: false
-          custom-title: Language Distribution
-          category-order: languages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
