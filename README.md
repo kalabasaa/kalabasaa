@@ -22,9 +22,6 @@
 
 ## About Me
 
-<img src="./ascii-art.png" width="290" align="right"/>
-
-
 
 My friends call me 'Renier', I'm a BS Information Technology student who enjoys building software, exploring new technologies, and turning ideas into practical applications.
 
@@ -82,6 +79,19 @@ Outside of programming, I enjoy playing video games, working out, and spending t
 ![Aseprite](https://img.shields.io/badge/Aseprite-20232A?style=for-the-badge&logo=aseprite&logoColor=7D929E)
 [![Figma](https://img.shields.io/badge/Figma-20232A?style=for-the-badge&logo=figma&logoColor=F24E1E)](#)
 [![Canva](https://custom-icon-badges.demolab.com/badge/Canva-20232A.svg?style=for-the-badge&logo=canva&logoColor=00C4CC)](#)
+
+
+<h2 align="center">GitHub Statistics</h2>
+
+<p align="center">
+  <img src="images/stats.svg" width="49%" />
+  <img src="images/languages.svg" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kalabasaa&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+</p>
+
 
 ## GitHub Activity
 
