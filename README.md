@@ -23,15 +23,20 @@
 ## About Me
 
 
-My friends call me 'Renier', I'm a BS Information Technology student who enjoys building software, exploring new technologies, and turning ideas into practical applications.
+I'm Renier, a Backend Web Developer and Layout Graphic Artist. I build web applications, work with databases, and create visual designs.
 
-I primarily work with Laravel, PHP, and PostgreSQL while continuously expanding my knowledge of other tools and technologies. I enjoy learning beyond my curriculum because there's always something new to discover in software engineering.
+Currently building **[ClashZone](https://clashzone-wiki.vercel.app/)**, a Clash of Clans fan encyclopedia while learning TypeScript and React through hands-on development.
 
-Most of my time is spent building personal projects, experimenting with new technologies, and improving my understanding of programming concepts. My goal is to become a better developer by creating software that is useful, maintainable, and solves real-world problems.
+## Projects
 
-Outside of programming, I enjoy playing video games, working out, and spending time painting or sketching.
+- **[ClashZone](https://github.com/kalabasaa/clash-zone)** - Clash of Clans fan encyclopedia built with React and TypeScript. *(In Progress)*
+- **[Tour Travel Request](https://github.com/kalabasaa/ServiceNow-TourTravelRequest)** - ServiceNow fundamentals and application development. *(Learning Project)*
+- **[Acadex](https://github.com/kalabasaa/Acadex)** - Android student companion app built with Kotlin and SQLite.
+- **[Ascend](https://github.com/kalabasaa/ASCEND)** - Gym management system built with Laravel and MySQL.
+- **[Atomic Bits](https://github.com/kalabasaa/atomic-bits)** - Productivity and academic collaboration platform built with PHP and PostgreSQL.
+- **[Arca Online](https://github.com/kalabasaa/arca-online)** - Inventory and sales management system for small businesses, built with PHP and MySQL.
+- **[Arca Desk](https://github.com/kalabasaa/arca-desk)** - Desktop inventory and sales management system for small businesses, built with C# dotnet for windows.
 
-<br clear="right"/>
 
 ## Tech Stack
 
