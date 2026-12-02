@@ -86,11 +86,10 @@ Currently building **[ClashZone](https://clashzone-wiki.vercel.app/)**, a Clash 
 [![Canva](https://custom-icon-badges.demolab.com/badge/Canva-20232A.svg?style=for-the-badge&logo=canva&logoColor=00C4CC)](#)
 
 
-<h2 align="center">GitHub Statistics</h2>
+<h2>GitHub Statistics</h2>
 
 <p align="center">
-  <img src="images/stats.svg" width="49%" />
-  <img src="images/languages.svg" width="49%" />
+  <img src="images/stats.svg" width="100%" />
 </p>
 
 <p align="center">
