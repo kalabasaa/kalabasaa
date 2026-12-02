@@ -22,15 +22,18 @@
 
 ## About Me
 
+I'm Renier, a Backend Web Developer and Layout Graphic Artist. I build web applications, work with databases, and create visual designs using Photoshop and Illustrator.
 
-I'm Renier, a Backend Web Developer and Layout Graphic Artist. I build web applications, work with databases, and create visual designs.
+I recently finished **[ClashZone](https://clashzone-wiki.vercel.app/)**, a Clash of Clans fan encyclopedia built with React. I'm primarily a backend developer, but I also understand frontend development. Does that make me a bit of a full-stack developer.
 
-Currently building **[ClashZone](https://clashzone-wiki.vercel.app/)**, a Clash of Clans fan encyclopedia while learning TypeScript and React through hands-on development.
+I also do graphic design, which makes me a layout graphic artist as well.
+
+I'm currently learning **Rust** and exploring systems programming. I want to keep learning, expand my technical skills, and develop knowledge in areas that may be less easily automated by AI.
 
 ## Projects
 
-- **[ClashZone](https://github.com/kalabasaa/clash-zone)** - Clash of Clans fan encyclopedia built with React and TypeScript. *(In Progress)*
-- **[Tour Travel Request](https://github.com/kalabasaa/ServiceNow-TourTravelRequest)** - ServiceNow fundamentals and application development. *(Learning Project)*
+- **[ClashZone](https://github.com/kalabasaa/clash-zone)** - Clash of Clans fan encyclopedia built with React and TypeScript. 
+- **[TourTravelRequest](https://github.com/kalabasaa/ServiceNow-TourTravelRequest)** - ServiceNow fundamentals and application development. *(Learning Project)*
 - **[Acadex](https://github.com/kalabasaa/Acadex)** - Android student companion app built with Kotlin and SQLite.
 - **[Ascend](https://github.com/kalabasaa/ASCEND)** - Gym management system built with Laravel and MySQL.
 - **[Atomic Bits](https://github.com/kalabasaa/atomic-bits)** - Productivity and academic collaboration platform built with PHP and PostgreSQL.
