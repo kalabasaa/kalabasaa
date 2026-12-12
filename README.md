@@ -88,13 +88,6 @@ I'm currently learning **Rust** and exploring systems programming. I want to kee
 [![Figma](https://img.shields.io/badge/Figma-20232A?style=for-the-badge&logo=figma&logoColor=F24E1E)](#)
 [![Canva](https://custom-icon-badges.demolab.com/badge/Canva-20232A.svg?style=for-the-badge&logo=canva&logoColor=00C4CC)](#)
 
-
-<h2>GitHub Statistics</h2>
-
-<p align="center">
-  <img src="images/stats.svg" width="100%" />
-</p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kalabasaa&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 </p>
