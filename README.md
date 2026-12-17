@@ -94,7 +94,7 @@ I'm currently learning **Rust** and exploring systems programming. I want to kee
 
 
 ## GitHub Activity
-
+<!--
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/kalabasaa/kalabasaa/output/github-contribution-grid-snake-dark.svg"
@@ -102,7 +102,7 @@ I'm currently learning **Rust** and exploring systems programming. I want to kee
     alt="GitHub Contribution Snake"
   />
 </div>
-
+-->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F7F7F5,100:E8E8E3&height=7&section=footer" width="100%"/>
