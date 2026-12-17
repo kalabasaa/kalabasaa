@@ -8,6 +8,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=323330)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](#)
 [![C#](https://custom-icon-badges.demolab.com/badge/C%23-007ACC.svg?style=flat-square&logo=cshrp&logoColor=white)](#)
 
@@ -24,15 +25,14 @@
 
 I'm Renier, a Backend Web Developer and Layout Graphic Artist. I build web applications, work with databases, and create visual designs using Photoshop and Illustrator.
 
+I'm currently learning **Rust** and building **[nits](https://github.com/kalabasaa/nits)**, a command-line toolkit for network inspection, monitoring, and security testing. I'm also exploring systems programming and expanding my knowledge of low-level development.
+
 I recently finished **[ClashZone](https://clashzone-wiki.vercel.app/)**, a Clash of Clans fan encyclopedia built with React. I'm primarily a backend developer, but I also understand frontend development. Does that make me a bit of a full-stack developer.
-
-I also do graphic design, which makes me a layout graphic artist as well.
-
-I'm currently learning **Rust** and exploring systems programming. I want to keep learning, expand my technical skills, and develop knowledge in areas that may be less easily automated by AI.
 
 ## Projects
 
-- **[ClashZone](https://github.com/kalabasaa/clash-zone)** - Clash of Clans fan encyclopedia built with React and TypeScript. 
+- **[Nits](https://github.com/kalabasaa/nits)** - Rust-based command-line toolkit for network inspection, monitoring, and security testing.
+- **[ClashZone](https://github.com/kalabasaa/clash-zone)** - Clash of Clans fan encyclopedia built with React and TypeScript.
 - **[TourTravelRequest](https://github.com/kalabasaa/ServiceNow-TourTravelRequest)** - ServiceNow fundamentals and application development. *(Learning Project)*
 - **[Acadex](https://github.com/kalabasaa/Acadex)** - Android student companion app built with Kotlin and SQLite.
 - **[Ascend](https://github.com/kalabasaa/ASCEND)** - Gym management system built with Laravel and MySQL.
@@ -79,8 +79,10 @@ I'm currently learning **Rust** and exploring systems programming. I want to kee
 <br>
 ![Python](https://img.shields.io/badge/Python-20232A?style=for-the-badge&logo=python&logoColor=3776AB)
 [![C++](https://img.shields.io/badge/C%2B%2B-20232A?style=for-the-badge&logo=c%2B%2B&logoColor=%2300599C)](#)
+![Rust](https://img.shields.io/badge/Rust-20232A?style=for-the-badge&logo=rust&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-20232A?style=for-the-badge&logo=raspberrypi&logoColor=A22846)
 ![Arduino](https://img.shields.io/badge/Arduino-20232A?style=for-the-badge&logo=arduino&logoColor=00979D)
+![Clap](https://img.shields.io/badge/Clap-20232A?style=for-the-badge&logo=rust&logoColor=white)
 <br>
 ![Photoshop](https://img.shields.io/badge/Photoshop-20232A?style=for-the-badge&logo=data:image%2Fsvg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB4PSI1MCIgeT0iNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjU3IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMzFDNUYwIj5QczwvdGV4dD48L3N2Zz4=)
 ![Illustrator](https://img.shields.io/badge/Illustrator-20232A?style=for-the-badge&logo=data:image%2Fsvg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB4PSI1MCIgeT0iNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjU3IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRkY5QTAwIj5BaTwvdGV4dD48L3N2Zz4=)
