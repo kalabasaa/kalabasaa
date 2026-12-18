@@ -89,14 +89,14 @@ I recently finished **[ClashZone](https://clashzone-wiki.vercel.app/)**, a Clash
 ![Aseprite](https://img.shields.io/badge/Aseprite-20232A?style=for-the-badge&logo=aseprite&logoColor=7D929E)
 [![Figma](https://img.shields.io/badge/Figma-20232A?style=for-the-badge&logo=figma&logoColor=F24E1E)](#)
 [![Canva](https://custom-icon-badges.demolab.com/badge/Canva-20232A.svg?style=for-the-badge&logo=canva&logoColor=00C4CC)](#)
-
+<!--
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kalabasaa&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 </p>
-
+-->
 
 ## GitHub Activity
-<!--
+
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/kalabasaa/kalabasaa/output/github-contribution-grid-snake-dark.svg"
@@ -104,7 +104,7 @@ I recently finished **[ClashZone](https://clashzone-wiki.vercel.app/)**, a Clash
     alt="GitHub Contribution Snake"
   />
 </div>
--->
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F7F7F5,100:E8E8E3&height=7&section=footer" width="100%"/>
